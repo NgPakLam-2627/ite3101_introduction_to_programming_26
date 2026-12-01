@@ -1,7 +1,7 @@
 phrase = "A bird in the hand..."
 
 for c in phrase:
-    if c == 'A':
+    if c == 'A' or c == 'a':
         print('X', end='')
     elif c == 'a':
         print('x', end='')
