@@ -9,3 +9,5 @@ for num in numbers:
 
 for num in numbers:
     print(num ** 2)
+
+ 
