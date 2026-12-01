@@ -1,2 +1,4 @@
 def reverse(text):
-    return text[::-1]
+    result = ""
+    for char in text:
+    result = char + resultreturn result
