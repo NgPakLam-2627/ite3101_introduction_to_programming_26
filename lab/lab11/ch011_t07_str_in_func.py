@@ -1,4 +1,4 @@
-n = "Hello"
+n = "hello"
 
 
 def string_function(s):
