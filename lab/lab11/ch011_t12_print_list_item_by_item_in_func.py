@@ -1,7 +1,7 @@
 n = [3, 5, 7]
 def print_list(x):
 
-    for i in range(0, len(n)):
+    for i in range(0, len(n))x
     print(n[i])
 
 print_list(n)
