@@ -1,6 +1,10 @@
 phrase = "A bird in the hand..."
 
-# Add your for loop
+for c in phrase:
+    if c == 'A' or c == 'a':
+        print('X', end='')
+    else:
+        print(c, end='')
 
 
 # Don't delete this print statement!
