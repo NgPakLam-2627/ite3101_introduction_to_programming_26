@@ -10,3 +10,5 @@ def flatten(lists):
 
 
 print(flatten(n))
+
+ 
