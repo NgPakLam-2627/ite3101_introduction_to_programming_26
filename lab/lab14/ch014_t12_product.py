@@ -3,3 +3,5 @@ def product(numbers):
     for num in numbers:
         total *= num
     return total
+
+ 

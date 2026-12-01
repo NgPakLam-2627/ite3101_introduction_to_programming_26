@@ -5,3 +5,5 @@ def median(numbers):
         return sorted_numbers[n // 2]
     else:
         return (sorted_numbers[n // 2 - 1] + sorted_numbers[n // 2]) / 2
+
+ 

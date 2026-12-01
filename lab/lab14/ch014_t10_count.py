@@ -4,3 +4,5 @@ def count(sequence, item):
         if element == item:
             total += 1
     return total
+
+ 
